@@ -3,7 +3,7 @@
 "rewrites": [
 {
 "source": "/(.*)",
-"destination": "http://SEU_IP_OU_DOMINIO/$1"
+"destination": "http://143.14.244.242/$1"
 }
 ]
 }
